@@ -48,20 +48,17 @@ CodeAlpha_Orbit/
 **Requirements:** Node.js 18+, MongoDB (local or Atlas)
 
 ```bash
-# 1. Clone
-git clone https://github.com/Samia-Afroz/CodeAlpha_Orbit.git
-cd CodeAlpha_Orbit
 
-# 2. Install
+# Install
 npm install --prefix server
 npm install --prefix client
 
-# 3. Environment
+# Environment
 cd server
 cp .env.example .env      # then edit MONGO_URI and JWT_SECRET
 cd ..
 
-# 4. Run (two terminals)
+# Run (two terminals)
 cd server && npm run dev       # API on http://localhost:5000
 cd client && npm run dev       # App on http://localhost:5173
 ```
