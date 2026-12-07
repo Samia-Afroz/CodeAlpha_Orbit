@@ -9,9 +9,7 @@
 
 ## About
 
-Orbit is a Trello/Asana-style collaboration tool. Teams create group projects, invite members, assign tasks on a board, discuss inside each task, and see live updates and notifications the moment something changes.
-
-Built as **Task 3** of my **CodeAlpha Full Stack Development Internship**.
+Orbit is a collaboration tool. Teams create group projects, invite members, assign tasks on a board, discuss inside each task, and see live updates and notifications the moment something changes.
 
 ## Features
 
@@ -89,11 +87,3 @@ cd client && npm run dev       # App on http://localhost:5173
 | Notifications | `GET /api/notifications`, `PATCH /api/notifications/read-all` |
 | Dashboard | `GET /api/dashboard` |
 
-## Author
-
-**Samia Afroz**
-GitHub: [@Samia-Afroz](https://github.com/Samia-Afroz)
-
-## Acknowledgement
-
-Developed during the CodeAlpha Full Stack Development Internship.
